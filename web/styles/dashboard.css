@@ -1,0 +1,64 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 23 de nov. de 2026, 23:18:30
+    Author     : chandilene
+*/
+
+    body {
+        background-color: #f4f6f9;
+    }
+
+    .sidebar {
+        min-height: 100vh;
+        background-color: #1e3a5f;
+    }
+
+    .sidebar .nav-link {
+        color: #dce6f1;
+        padding: 12px 18px;
+        border-radius: 8px;
+        margin-bottom: 5px;
+    }
+
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active {
+        background-color: #315780;
+        color: white;
+    }
+
+    .sidebar .nav-link.disabled {
+        color: #91a5bb;
+        opacity: 0.7;
+    }
+
+    .topbar {
+        background-color: white;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .dashboard-card {
+        border: none;
+        border-radius: 12px;
+        transition: transform 0.2s;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .card-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 23px;
+    }
+
+    .section-title {
+        color: #334155;
+    }

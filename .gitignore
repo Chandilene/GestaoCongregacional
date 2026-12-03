@@ -1,0 +1,18 @@
+
+# Arquivos compilados
+/build/
+/dist/
+/target/
+
+# Configurações privadas do NetBeans
+/nbproject/private/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.class
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+

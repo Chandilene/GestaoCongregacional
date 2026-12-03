@@ -1,0 +1,131 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 1 de dez. de 2026, 23:39:31
+    Author     : chandilene
+*/
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.85), transparent 32%),
+    radial-gradient(circle at 85% 80%, rgba(255, 214, 130, 0.30), transparent 30%),
+    linear-gradient(135deg,
+        #83add4,
+        #b5d0eb,
+        #739cc5);
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 580px;
+    display: flex;
+    background: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.30);
+}
+
+.login-brand {
+    width: 48%;
+    background: linear-gradient(145deg, #0a2345, #123f70);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.login-brand img {
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    object-fit: contain;
+}
+
+.login-brand p {
+    color: #d7e1ef;
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.login-form-area {
+    width: 52%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px;
+}
+
+.login-form-content {
+    width: 100%;
+    max-width: 360px;
+}
+
+.login-form-content h2 {
+    color: #102d50;
+    font-weight: 700;
+}
+
+.login-form-content .subtitulo {
+    color: #7b8795;
+    margin-bottom: 35px;
+}
+
+/* Campos */
+.login-form-content .form-label {
+    color: #263b53;
+    font-weight: 600;
+}
+
+.login-form-content .form-control {
+    min-height: 48px;
+    border: 1px solid #dce3eb;
+    border-radius: 9px;
+}
+
+.login-form-content .form-control:focus {
+    border-color: #c69a3a;
+    box-shadow: 0 0 0 0.2rem rgba(198, 154, 58, 0.15);
+}
+
+
+.btn-login {
+    min-height: 49px;
+    background: #123b68;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #c69a3a;
+    color: #ffffff;
+}
+
+
+.login-footer {
+    color: #929eac;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+

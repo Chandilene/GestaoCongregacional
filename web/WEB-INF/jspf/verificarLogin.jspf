@@ -1,0 +1,13 @@
+<%
+    // Recuperar o ID do usuário da sessão
+    Integer idUsuarioLogado = (Integer) session.getAttribute("idUsuario");
+
+    // Verificar se existe um usuário autenticado
+    if (idUsuarioLogado == null) {
+
+        // Redirecionar para a tela de login
+        response.sendRedirect(request.getContextPath() + "/index.jsp");
+
+        return;
+    }
+%>
